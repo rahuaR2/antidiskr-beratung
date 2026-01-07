@@ -1,0 +1,58 @@
+Bias-Klassifizierung: 
+conda activate ai_ethics_env
+cd "C:\Users\rmesghina\OneDrive - WBSEDU\BootCamp\05_KI_Methoden\Projekt_ai_ethics_skill_profiler"
+python src/train_iris_model.py
+
+cd dashboard
+streamlit run app.py
+
+
+Bias-Testing: 
+
+
+cd "C:\Users\rmesghina\OneDrive - WBSEDU\BootCamp\05_KI_Methoden\Projekt_ai_ethics_skill_profiler"
+conda activate ai_ethics_env
+python train_lstm_text_bias.py
+streamlit run app.py
+
+conda install -c conda-forge opencv
+
+
+Load Dashboard:
+
+conda activate ai_ethics_env
+cd "C:\Users\rmesghina\OneDrive - WBSEDU\BootCamp\05_KI_Methoden\Projekt_ai_ethics_skill_profiler\dashboard"
+streamlit run app.py
+
+
+
+_____
+
+
+conda activate WBS_2025_LangChain
+
+cd "C:\Users\rmesghina\OneDrive - WBSEDU\BootCamp\07_KI_Datenmanagement\Tag 04\Advanced_Streamlit"
+
+streamlit run app_langchain.py
+
+from duckduckgo_search import DDGS
+
+________
+cd C:\Users\rmesghina\OneDrive - WBSEDU\BootCamp\07_KI_Datenmanagement\Projekt_Antidisk_Berater
+conda activate antidiskr
+
+python -m app.main
+
+start data\exports\analytics_records_structured.csv
+
+
+cd C:\Users\rmesghina\OneDrive - WBSEDU\BootCamp\07_KI_Datenmanagement\Projekt_Antidisk_Berater\data\Exports
+
+
+streamlit run app/streamlit_app.py
+
+app/streamlit_app.py
+
+Ich wurde aufgrund meiner körperlichen Behinderung im Bewerbungsverfahren diskriminiert. Mir wurden zudem unangemessene Fragen beim Bewerbungsgespräch gestellt die sich auch auf meine Herkunft bezogen haben. Ich bin eine Schwarze Frau. Da der Arbeitgeber mich bei gleicher Eignung im Auswahlverfahren bevorzugen muss, kann ich nicht verstehen, weshalb die Entscheidung auf eine andere Person gefallen ist, da ich bereits 5 Jahre Berufserfahrung für diesen Bereich mitbringe. 
+
+

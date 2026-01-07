@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+*.conda
+
+# Secrets
+.env
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data / outputs / vectorstores
+data/exports/
+data/vectorstore_laws/
+data/**/vectorstore*
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+.env
